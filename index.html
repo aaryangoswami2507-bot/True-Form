@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>True Form — Modern Simplicity. Timeless Character.</title>
+  <meta name="description" content="True Form is a premium clothing brand defined by modern simplicity and timeless character. Explore our curated collection of refined essentials.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <span class="loader-brand">TRUE FORM</span>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-brand">TRUE FORM</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#newsletter">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#about">About</a>
+    <a href="#collection">Collection</a>
+    <a href="#lookbook">Lookbook</a>
+    <a href="#newsletter">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="hero.png" alt="True Form lifestyle fashion editorial">
+    </div>
+    <div class="hero-shapes">
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+    </div>
+    <div class="hero-content">
+      <h1>True Form</h1>
+      <p class="tagline">Modern Simplicity. Timeless Character.</p>
+      <a href="#collection" class="hero-cta" id="heroCta">Shop Collection</a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image reveal-left">
+        <img src="about.png" alt="True Form craftsmanship">
+      </div>
+      <div class="about-text reveal-right">
+        <span class="section-label">Our Story</span>
+        <h2>Crafted for Those Who Value Simplicity</h2>
+        <p>True Form was born from a belief that clothing should feel as effortless as it looks. We design timeless pieces rooted in quality craftsmanship and understated beauty — garments that speak quietly but leave a lasting impression.</p>
+        <p>Each collection draws from natural textures, muted palettes, and clean silhouettes, creating a wardrobe that transcends trends and grows with you.</p>
+        <a href="#collection" class="btn-text">Explore the Collection <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collection -->
+  <section class="collection" id="collection">
+    <div class="section-header reveal">
+      <span class="section-label">Featured</span>
+      <h2 class="section-title">The Essentials</h2>
+      <p class="section-subtitle">Refined basics designed for everyday elegance. Each piece is thoughtfully crafted from premium natural fabrics.</p>
+    </div>
+    <div class="collection-grid">
+      <div class="product-card reveal" style="transition-delay: 0.1s;">
+        <div class="product-image">
+          <img src="product1.png" alt="Linen Oversized Shirt">
+          <div class="product-overlay">
+            <button class="btn-add-cart" aria-label="Add Linen Oversized Shirt to cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Linen Oversized Shirt</h3>
+          <p class="product-price">$128</p>
+        </div>
+      </div>
+      <div class="product-card reveal" style="transition-delay: 0.2s;">
+        <div class="product-image">
+          <img src="product2.png" alt="Wool Tailored Blazer">
+          <div class="product-overlay">
+            <button class="btn-add-cart" aria-label="Add Wool Tailored Blazer to cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Wool Tailored Blazer</h3>
+          <p class="product-price">$295</p>
+        </div>
+      </div>
+      <div class="product-card reveal" style="transition-delay: 0.3s;">
+        <div class="product-image">
+          <img src="product3.png" alt="Relaxed Cotton Trousers">
+          <div class="product-overlay">
+            <button class="btn-add-cart" aria-label="Add Relaxed Cotton Trousers to cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Relaxed Cotton Trousers</h3>
+          <p class="product-price">$145</p>
+        </div>
+      </div>
+      <div class="product-card reveal" style="transition-delay: 0.4s;">
+        <div class="product-image">
+          <img src="product4.png" alt="Cashmere Knit Sweater">
+          <div class="product-overlay">
+            <button class="btn-add-cart" aria-label="Add Cashmere Knit Sweater to cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Cashmere Knit Sweater</h3>
+          <p class="product-price">$215</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook Section -->
+  <section class="lookbook" id="lookbook">
+    <div class="lookbook-bg">
+      <img src="lookbook.png" alt="True Form lookbook editorial" id="lookbookImg">
+    </div>
+    <div class="lookbook-overlay"></div>
+    <div class="lookbook-content reveal">
+      <span class="section-label">Spring / Summer 2026</span>
+      <h2>The New<br>Collection</h2>
+      <p>A curation of essential silhouettes reimagined through the lens of modern simplicity and natural beauty.</p>
+      <a href="#" class="btn-lookbook">View Lookbook</a>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter-container reveal">
+      <span class="section-label">Stay Connected</span>
+      <h2 class="section-title">Join the Movement</h2>
+      <p class="section-subtitle">Be the first to know about new arrivals, exclusive offers, and the stories behind our craft.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <div class="footer-brand">TRUE FORM</div>
+        <p class="footer-desc">Modern simplicity meets timeless character. Premium essentials designed for the thoughtful individual.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Shop</h4>
+        <div class="footer-links">
+          <a href="#">New Arrivals</a>
+          <a href="#">Essentials</a>
+          <a href="#">Outerwear</a>
+          <a href="#">Accessories</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <div class="footer-links">
+          <a href="#">Our Story</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Follow Us</h4>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter / X">X</a>
+          <a href="#" aria-label="Pinterest">PI</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 True Form. All rights reserved.</p>
+      <div>
+        <a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
